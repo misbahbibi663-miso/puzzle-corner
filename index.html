@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore two Android puzzle games: Arrow Out and One Line Puzzle.">
+  <title>Puzzle Corner</title>
+  <!-- Monetag: paste the website verification meta tag here if using meta-tag verification. -->
+  <!-- Paste any ad script that the provider specifically requires in the head here. -->
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #f5f3ed;
+      color: #192622;
+      font: 1rem/1.6 system-ui, sans-serif;
+    }
+    main { width: min(100% - 2rem, 64rem); margin: 0 auto; padding: clamp(2rem, 7vw, 5rem) 0; }
+    header { max-width: 35rem; margin-bottom: 2.4rem; }
+    h1 { margin: 0; font-size: clamp(3rem, 9vw, 6rem); line-height: .98; letter-spacing: -.075em; }
+    h2 { margin: 0; font-size: 1.65rem; line-height: 1.2; }
+    p { margin: .8rem 0 0; }
+    header p { font-size: 1.15rem; color: #45564d; }
+    .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+    .game { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(1.25rem, 4vw, 2rem); border: 1px solid #cad7ca; border-radius: 1.25rem; background: #e3efe0; }
+    .game + .game { background: #efe5fb; border-color: #ded0ed; }
+    .symbol { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border-radius: .9rem; margin-bottom: 1.4rem; background: #183c2c; color: white; font-size: 1.7rem; }
+    .game + .game .symbol { background: #4c2a70; }
+    .game p { flex: 1; }
+    .game a { display: inline-block; margin-top: 1.35rem; padding: .65rem 1rem; border-radius: .55rem; color: white; background: #202d28; text-decoration: none; font-weight: 650; }
+    .game a:hover { background: #384a42; }
+    a:focus-visible { outline: 3px solid #4b28a0; outline-offset: 3px; }
+    .ad-slot { margin: 1.5rem 0; max-width: 100%; overflow-x: auto; text-align: center; }
+    .ad-slot:empty { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Puzzle Corner</h1>
+      <p>Pick a puzzle for your next break. Clear an arrow maze or connect the dots in one stroke.</p>
+    </header>
+
+    <div class="ad-slot" id="adsterra-slot"><!-- Adsterra: paste your on-page ad code here. --></div>
+
+    <section class="games" aria-label="Android puzzle games">
+      <article class="game">
+        <span class="symbol" aria-hidden="true">↗</span>
+        <h2>Arrow Out</h2>
+        <p>Look ahead and find the right order to clear the arrows from the maze.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.gugugames.arrow.out.tap.escape.puzzle.maze" aria-label="Get Arrow Out on Google Play">Google Play ↗</a>
+      </article>
+      <article class="game">
+        <span class="symbol" aria-hidden="true">⋰</span>
+        <h2>One Line Puzzle</h2>
+        <p>Connect the dots in a single stroke and reveal the shape behind each puzzle.</p>
+        <a href="https://play.google.com/store/apps/details?id=com.gugugames.spear.lancer.fun.game" aria-label="Get One Line Puzzle on Google Play">Google Play ↗</a>
+      </article>
+    </section>
+
+    <div class="ad-slot" id="monetag-slot"><!-- Monetag: paste an in-page ad tag here if your format uses one. --></div>
+  </main>
+  <!-- For site-wide ad formats, follow your network's placement instructions for the exact tag. -->
+</body>
+</html>
